@@ -1,0 +1,25 @@
+.belling-container {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+.close-btn {
+    padding: 3px;
+    cursor: pointer;
+    transition: .1s ease-out all;
+    border-radius: 8px;
+}
+
+.close-btn:hover {
+    background-color: rgb(202, 200, 200);
+}
+
+.for-input input {
+    outline: none;
+    border: 1px solid gray;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.for-input input:focus{
+    border:2px solid skyblue;
+}

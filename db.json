@@ -1,0 +1,143 @@
+{
+  "students": [
+    {
+      "name": "Eshmat Toshmatov",
+      "teacher": "Smith",
+      "age": 38,
+      "phoneNumber": "+998653254512",
+      "course": "Roboto Texnika",
+      "id": "nL_sYuAfb7I"
+    },
+    {
+      "name": "Farangiz Soliyeva",
+      "teacher": "Smith ",
+      "age": 6,
+      "phoneNumber": "+998505082511",
+      "course": "Full stack",
+      "id": "3779IGbUR4M"
+    },
+    {
+      "name": "Intizor Qarshiyeva",
+      "teacher": "Johnson",
+      "age": 27,
+      "phoneNumber": "+998958456588",
+      "course": "Mobile Graph",
+      "id": "F1H9TjABvUI"
+    },
+    {
+      "name": "Temur Nurmurodov",
+      "teacher": "Diyorbek ",
+      "age": 4,
+      "phoneNumber": "+998334778587",
+      "course": "Backend Development",
+      "id": "G2s-TI9uzDo"
+    },
+    {
+      "name": "Nurmurodova Bonu ",
+      "teacher": "Temurbek Nurmurodov",
+      "age": 38,
+      "phoneNumber": "+998931445718",
+      "course": "SMM pro",
+      "id": "aI7UNQrxkrs"
+    }
+  ],
+  "todayPlan": [
+    {
+      "id": "2",
+      "time": "11:00",
+      "course_name": "Design G1"
+    },
+    {
+      "id": "3",
+      "time": "14:00",
+      "course_name": "Frontend G1"
+    },
+    {
+      "time": "19:00",
+      "course_name": "UIUX",
+      "id": "AcWbIzja2sA"
+    },
+    {
+      "time": "10:00",
+      "course_name": "UIUX",
+      "id": "PMgaxX5YfT4"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "1",
+      "time": "09:00 - 10:30",
+      "courseName": "Backend Development G2",
+      "teacher": "Smith",
+      "room": "Room 101",
+      "studentCount": 15
+    },
+    {
+      "id": "2",
+      "time": "11:00 - 12:30",
+      "courseName": "UI/UX Design G1",
+      "teacher": "Johnson",
+      "room": "Room 203",
+      "studentCount": 12
+    },
+    {
+      "id": "3",
+      "time": "14:00 - 15:30",
+      "courseName": "Frontend Development G2",
+      "teacher": "Williams",
+      "room": "Room 105",
+      "studentCount": 18
+    },
+    {
+      "id": "4",
+      "time": "16:00 - 17:30",
+      "courseName": "Mobile Development G3",
+      "teacher": "Brown",
+      "room": "Room 302",
+      "studentCount": 14
+    }
+  ],
+  "payments": [
+    {
+      "id": "1",
+      "student_id": "nL_sYuAfb7I",
+      "amount": 1200,
+      "date": "2026-06-25",
+      "month": "June",
+      "status": "completed"
+    },
+    {
+      "student_id": "3779IGbUR4M",
+      "amount": "20",
+      "date": "2026-07-04",
+      "month": "August",
+      "status": "pending",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "student_id": "F1H9TjABvUI",
+      "amount": 1000,
+      "date": "2026-06-02",
+      "month": "December",
+      "status": "completed"
+    },
+    {
+      "student_id": "G2s-TI9uzDo",
+      "amount": 1000,
+      "date": "2026-07-02",
+      "month": "August",
+      "status": "pending",
+      "id": "EEg7gjQFBA8"
+    },
+    {
+      "student_id": "aI7UNQrxkrs",
+      "amount": "500",
+      "date": "2026-07-04",
+      "month": "August",
+      "status": "completed",
+      "id": "pMnja_Chvxk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

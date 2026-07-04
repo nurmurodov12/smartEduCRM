@@ -1,0 +1,20 @@
+.schedule-container {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+
+.corner {
+    border-top-left-radius: 15px;    /* Tepa-chap burchak */
+    border-bottom-left-radius: 15px; /* Pastki-chap burchak */
+    
+    /* O'ng tomondagi burchaklar o'z holicha (0) qoladi */
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.detail {
+    cursor: pointer;
+    transition: .2s ease-in-out all;
+}
+.detail:hover {
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 1px, rgba(0, 0, 0, 0.07) 0px 2px 2px, rgba(0, 0, 0, 0.07) 0px 4px 4px, rgba(0, 0, 0, 0.07) 0px 8px 8px, rgba(0, 0, 0, 0.07) 0px 16px 16px;
+} 

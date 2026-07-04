@@ -1,0 +1,150 @@
+.students-container {
+    max-width: 1200px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    height: auto;
+    margin-top: 40px;
+    border-radius: 15px;
+}
+
+.students-header {
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.students-header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.add-button {
+    background-color: rgb(85, 85, 241);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.infos {
+    background-color: #edeef1;
+    width: 100%;
+    display: flex;
+    gap: 200px;
+    padding: 20px;
+}
+
+.infos p {
+    font-weight: 500;
+    color: rgb(72, 72, 72);
+
+}
+
+.students-container-api {
+    width: 100%;
+    height: auto;
+}
+
+/* student component */
+
+.student-card {
+    display: grid;
+    grid-template-columns: 
+        1.3fr
+        1.3fr
+        1.5fr
+        1.4fr
+        1fr
+    ;
+
+    align-items: center;
+    padding: 20px;
+}
+
+
+.student-card:hover {
+    background-color: #edeef1;
+}
+
+.paid-status {
+    background-color: #ddfbe8;
+    border-radius: 25px;
+    width: 70px;
+    padding: 10px;
+    color: green;
+    display: flex;
+    font-weight: 500;
+    height: 45px;
+    justify-content: center;    
+}
+
+.pending-status {
+    background-color: #ffebee;
+    border-radius: 25px;
+    width: 100px;
+    padding: 10px;
+    color: red;
+    display: flex;
+    font-weight: 500;
+    height: 35px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.actions {
+    display: flex;
+    gap: 25px;
+    font-size: 15px;
+    color: gray;
+}
+
+.student-name {
+    width: 100px;
+}
+
+.name-course {
+    width: 200px;
+}
+
+.statuses {
+    width: 50px;
+}
+
+.btn-1 {
+    padding: 5px;
+    border-radius: 11px;
+    transition: .2s all ease-in-out;
+}
+
+.btn-1:hover {
+    background-color: rgb(217, 217, 251);
+    color: blue;
+}
+
+.btn-2 {
+    padding: 5px;
+    border-radius: 11px;
+    transition: .2s all ease-in-out;
+    cursor: pointer;
+}
+
+.btn-2:hover {
+    background-color: rgb(246, 210, 210);
+    color: rgb(246, 116, 116);
+}
+
+@media(max-width: 1200px) {
+    .infos {
+        gap: 140px;
+    }
+
+    .student-card {
+        gap: 140px;
+    }
+
+    
+}
